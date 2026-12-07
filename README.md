@@ -1,1 +1,1 @@
-# droidian-wayne-trixie
+# droidian-wayne-trixie A build of droidian on xiaomi mi6x with debian trixie 
