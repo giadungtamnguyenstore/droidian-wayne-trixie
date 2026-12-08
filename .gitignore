@@ -1,0 +1,49 @@
+# Build outputs
+build/
+out/
+output/
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+*.tmp
+*.d
+
+# Generated images
+*.img
+*.img.gz
+*.iso
+*.qcow2
+*.tar
+*.tar.gz
+*.cpio
+*.cpio.gz
+
+# Downloaded ROM and firmware archives
+*.zip
+*.tgz
+*.7z
+
+# Extracted stock firmware
+sources/firmware/wayne/boot-stock.img
+sources/firmware/wayne/dspso-stock.bin
+sources/firmware/wayne/kernel-stock.bin
+sources/firmware/wayne/ramdisk-stock.cpio
+sources/firmware/wayne/dtb-candidate-*.dtb
+
+# Logs and temporary files
+logs/
+*.log
+/tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
